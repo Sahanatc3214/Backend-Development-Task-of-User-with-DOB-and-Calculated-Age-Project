@@ -40,6 +40,14 @@ DELETE/users/:id
 Response:
 <img width="959" height="337" alt="Screenshot 2026-06-13 111703" src="https://github.com/user-attachments/assets/314ebca3-4e8f-4b94-b338-c0bdbe995aec" />
 
+5. Update User
+
+PUT/users/:id
+
+Request:
+
+<img width="795" height="455" alt="Screenshot 2026-06-13 120030" src="https://github.com/user-attachments/assets/5e382a81-658a-492a-9fa2-7d6f6d373e44" />
+
 
 
 
